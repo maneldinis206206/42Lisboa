@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by mdinis.*
+*This project has been created as part of the 42 curriculum by mdinis-d.*
 
 # ft_printf
 
@@ -82,6 +82,17 @@ using the index `i`.
   of characters written. This value is added to the total result.
 - If a write operation fails, the function returns `-1` after calling `va_end()`.
 
+### Data Structure Choice
+
+No additional data structures, such as arrays or linked lists, were required for this implementation.
+
+The project uses:
+
+- `va_list` to access the variable arguments passed to `ft_printf()`.
+- An integer index (`i`) to navigate through the format string.
+- Recursive function calls to convert decimal and hexadecimal numbers into their corresponding characters.
+
+This approach was chosen because it keeps the implementation simple, avoids unnecessary memory allocation, and allows each conversion to be handled independently.
 
 ## Resources
 

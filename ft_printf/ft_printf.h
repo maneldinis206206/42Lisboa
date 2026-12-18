@@ -15,7 +15,6 @@
 
 # include <stdarg.h>
 # include <unistd.h>
-# include <stdlib.h>
 # include <stddef.h>
 
 int	print_char(int c);
